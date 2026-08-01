@@ -2,10 +2,10 @@
 
 > **Sistema Visual de Aprendizaje, Gobernanza y Referencia Arquitectónica para el Framework de Agentic QA Engineering.**
 
-[![Jira Cloud](https://img.shields.io/badge/Jira_Cloud-Workflow_Scheme-0052CC?logo=jira&logoColor=white)](https://alcalacar.github.io/jira-workflow-map/)
-[![Xray TMS](https://img.shields.io/badge/Xray-Test_Management-FF5630?logo=jira&logoColor=white)](https://alcalacar.github.io/jira-workflow-map/)
-[![Agentic QA](https://img.shields.io/badge/Framework-Agentic_QA_Stages_0--6-38BDF8?logo=playwright&logoColor=white)](https://alcalacar.github.io/jira-workflow-map/)
-[![GitHub Pages](https://img.shields.io/badge/Status-Live_Deployment-4ADE80?logo=github&logoColor=white)](https://alcalacar.github.io/jira-workflow-map/)
+[![Jira Cloud](https://img.shields.io/badge/Jira_Cloud-Workflow_Scheme-0052CC?logo=jira&logoColor=white)]
+[![Xray TMS](https://img.shields.io/badge/Xray-Test_Management-FF5630?logo=jira&logoColor=white)]
+[![Agentic QA](https://img.shields.io/badge/Framework-Agentic_QA_Stages_0--6-38BDF8?logo=playwright&logoColor=white)]
+[![GitHub Pages](https://img.shields.io/badge/Status-Live_Deployment-4ADE80?logo=github&logoColor=white)]
 
 ---
 
@@ -15,7 +15,7 @@ El **Mapa Interactivo de Workflows de Bunkai** es una aplicación web Single Pag
 
 Diseñado bajo una estética **Japandi Dark Mode** basada en los principios de diseño de **Apple e IDEO**, esta herramienta actúa como un **material de referencia continua** para desarrolladores, QA Engineers y Product Owners, facilitando la adopción del framework de gobernanza **Agentic QA**.
 
-👉 **Sitio Web en Vivo (GitHub Pages)**: [https://alcalacar.github.io/jira-workflow-map/](https://alcalacar.github.io/jira-workflow-map/)
+👉 **Sitio Web en Vivo (GitHub Pages)**: [https://alcalacar.github.io/jira-workflow-map/](https://alcarcis.github.io/jira-workflow-map/)
 
 ---
 
@@ -89,7 +89,7 @@ Este material de estudio y referencia fue creado por y para la comunidad de:
 
 ## 👤 Autor
 
-Diseñado y Creado con ❤️ por **[Carlos Alcalá (alcalacar)](https://github.com/alcalacar)**.
+Diseñado y Creado con ❤️ por **[Carlos Alcalá (alcarcis)](https://github.com/alcarcis)**.
 
 ---
 *Refleja el esquema real de Jira Cloud Workflow Scheme configurado para Bunkai QA Engineering.*
